@@ -1,8 +1,8 @@
 ## Prerequisites
 
-- A modern web browser.
-- Git.
-- A code editor such as Visual Studio Code.
+- A modern web browser
+- Git
+- A code editor such as Visual Studio Code
 
 ## Installation
 
@@ -26,11 +26,11 @@ Alternatively, use the Live Server extension in Visual Studio Code.
 
 ## Local Development
 
-1. Open the repository in your preferred code editor.
-2. Explore the HTML, CSS and JavaScript files.
-3. Modify the required components.
-4. Test changes across desktop and mobile screen sizes.
-5. Commit and push your changes.
+1. Open the repository in your preferred code editor
+2. Explore the HTML, CSS and JavaScript files
+3. Modify the required components
+4. Test changes across desktop and mobile screen sizes
+5. Commit and push your changes
 
 ## Deployment
 
