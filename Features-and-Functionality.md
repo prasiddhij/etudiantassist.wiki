@@ -6,12 +6,12 @@ The study materials section provides access to academic resources.
 
 Features include:
 
-- Branch-based categorisation.
-- Semester-based organisation.
-- Resource type filtering.
-- Search functionality.
-- Bookmarking.
-- Saved resources view.
+- Branch-based categorisation
+- Semester-based organisation
+- Resource type filtering
+- Search functionality
+- Bookmarking
+- Saved resources view
 
 ## 2. Engineering Projects
 
@@ -19,35 +19,35 @@ The projects section provides opportunities to explore practical engineering app
 
 Features include:
 
-- Project categorisation by domain.
-- Difficulty classification.
-- Project descriptions.
-- Milestone tracking.
-- Progress management.
+- Project categorisation by domain
+- Difficulty classification
+- Project descriptions
+- Milestone tracking
+- Progress management
 
 ## 3. Research Resources
 
-The research section helps students explore technical publications.
+The research section helps students explore technical publications
 
 Features include:
 
-- Research paper discovery.
-- Keyword-based searching.
-- Domain filtering.
-- Publication year filtering.
-- Plain-English summaries.
-- Citation copying.
-- External paper access.
+- Research paper discovery
+- Keyword-based searching
+- Domain filtering
+- Publication year filtering
+- Plain-English summaries
+- Citation copying
+- External paper access
 
 ## 4. User Interface
 
 The interface incorporates:
 
-- Responsive layouts.
-- Navigation components.
-- Search and filtering controls.
-- Dark and light themes.
-- Structured content cards.
+- Responsive layouts
+- Navigation components
+- Search and filtering controls
+- Dark and light themes
+- Structured content cards
 
 ## 5. Data Persistence
 
